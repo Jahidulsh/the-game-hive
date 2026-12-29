@@ -1,18 +1,33 @@
-﻿# The Game Hive
+# The Game Hive
 
-A Python-based desktop multi-game hub developed for the **SDP-200 (Software Development Project)** course at BUBT. It bundles five classic mini-games behind a unified interface with built-in player statistics and leaderboard tracking.
+Five desktop games in one launcher, with player records, leaderboards and statistics saved in MySQL.
 
-## Included Games & Modules
-- **Brick Buster** (`brickbuster10.py`) — Classic arcade paddle-and-brick breaker game.
-- **Hangman** (`hangman10.py` + `words.json`) — Word-guessing game powered by a JSON word bank.
-- **Maze** (`Maze10.py`) — Interactive maze navigation challenge.
-- **Tic-Tac-Toe** (`tic_tac_toe10.py`) — Classic two-player / AI grid strategy game.
-- **Trapper** (`Trapper10.py`) — Strategy-based trapping mini-game.
-- **Main Hub** (`interface10.py`) — Central launcher connecting all games.
-- **Leaderboard & Statistics** (`Leaderboard.py`, `Statistics.py`) — Tracks scores, wins, and gameplay history.
+Team university project (SDP-200, BUBT), team of 5.
 
-## How to Run Locally
-1. Ensure **Python 3.x** is installed.
-2. Run the main interface:
+**My part (Md. Jahidul Islam Shihab):** I developed games and built the MySQL database.
 
-    python interface10.py
+## Games
+
+| Game | File | What you do |
+| :-- | :-- | :-- |
+| Brick Buster | `brickbuster10.py` | Break the bricks across five levels |
+| Hangman | `hangman10.py` | Guess the word from `words.json` |
+| Maze | `Maze10.py` | Find the way out for points |
+| Tic-Tac-Toe | `tic_tac_toe10.py` | Play a friend or the bot |
+| Trapper | `Trapper10.py` | Place walls and survive |
+
+`interface10.py` is the main menu. `Leaderboard.py` and `Statistics.py` show the results.
+
+## Built with
+
+Python, Pygame and MySQL
+
+## Run it on Windows
+
+1. Start MySQL (for example in XAMPP) and import `database/schema.sql`. The games expect the user `root` with an empty password.
+2. Install the packages and open the main menu:
+
+```powershell
+pip install -r requirements.txt
+python interface10.py
+```
