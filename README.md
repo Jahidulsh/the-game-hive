@@ -1,4 +1,4 @@
-<a href="https://jahidulsh.github.io/#game-hive"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/desk-dark.webp"><img src="docs/desk-light.webp" alt="A small hand-held console that shows a Brick Buster game" width="100%"></picture></a>
+<a href="https://jahidulsh.github.io/#game-hive"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/desk-dark.webp"><img src="docs/desk-light.webp" alt="A small hand-held console on a desk that shows the Maze game" width="100%"></picture></a>
 
 # The Game Hive
 
@@ -7,6 +7,12 @@ Five desktop games in one launcher, with player records, leaderboards and statis
 Team university project (SDP-200, BUBT), team of 5.
 
 **My part (Md. Jahidul Islam Shihab):** I developed games and built the MySQL database.
+
+## Highlight: Maze
+
+Maze draws a new random maze every time you play. You start in the corner and look for the exit before the time runs out. Easy mode gives 4 minutes and hard mode gives 1.5 minutes. Every second left is one point, and your best score is saved in the leaderboard.
+
+You can [play a small version in the browser](https://jahidulsh.github.io/#game-hive).
 
 ## Games
 
