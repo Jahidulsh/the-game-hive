@@ -1,3 +1,5 @@
+<a href="https://jahidulsh.github.io/#game-hive"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/desk-dark.webp"><img src="docs/desk-light.webp" alt="A small hand-held console that shows a Brick Buster game" width="100%"></picture></a>
+
 # The Game Hive
 
 Five desktop games in one launcher, with player records, leaderboards and statistics saved in MySQL.
